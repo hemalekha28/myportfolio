@@ -19,7 +19,7 @@ export function Footer() {
             </p>
           </div>
           <div className="text-muted-foreground">
-            <p>&copy; 2024 Full Stack Developer. All rights reserved.</p>
+            <p>&copy; 2024 Hemalekha R. All rights reserved.</p>
           </div>
         </div>
       </div>
