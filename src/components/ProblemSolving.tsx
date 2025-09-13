@@ -13,7 +13,7 @@ const stats = [
   {
     icon: <Trophy className="h-8 w-8" />,
     label: "Contest Rating",
-    value: "1650+",
+    value: "1645+",
     color: "text-yellow-500"
   },
   {
@@ -26,7 +26,7 @@ const stats = [
 
 export function ProblemSolving() {
   const openGeeksForGeeks = () => {
-    window.open('https://auth.geeksforgeeks.org/user/your-username', '_blank');
+    window.open('https://leetcode.com/u/HEMA_LEKHA/', '_blank');
   };
 
   return (
@@ -80,7 +80,7 @@ export function ProblemSolving() {
             <Card className="card-hover">
               <CardContent className="p-12">
                 <div className="max-w-2xl mx-auto">
-                  <h3 className="text-2xl font-bold mb-4">GeeksforGeeks Profile</h3>
+                  <h3 className="text-2xl font-bold mb-4">LeetCode Profile</h3>
                   <p className="text-muted-foreground mb-8">
                     Actively solving coding challenges across various difficulty levels, 
                     focusing on data structures, algorithms, and competitive programming. 
@@ -92,7 +92,7 @@ export function ProblemSolving() {
                     className="hero-gradient text-white hover:opacity-90 transition-opacity"
                   >
                     <ExternalLink className="mr-2 h-5 w-5" />
-                    View GeeksforGeeks Profile
+                    View LeetCode Profile
                   </Button>
                 </div>
               </CardContent>

@@ -8,20 +8,10 @@ export function Footer() {
       whileInView={{ opacity: 1 }}
       transition={{ duration: 0.6 }}
       viewport={{ once: true }}
-      className="py-8 border-t bg-background"
+      className="py-8 border-t bg-background flex justify-center items-center"
     >
-      <div className="container mx-auto px-6">
-        <div className="flex flex-col md:flex-row items-center justify-between">
-          <div className="text-muted-foreground mb-4 md:mb-0">
-            <p className="flex items-center">
-              Built with <Heart className="h-4 w-4 mx-1 text-red-500" fill="currentColor" /> 
-              using React & Tailwind CSS
-            </p>
-          </div>
-          <div className="text-muted-foreground">
-            <p>&copy; 2024 Hemalekha R. All rights reserved.</p>
-          </div>
-        </div>
+      <div className="text-muted-foreground text-center">
+        <p>Hemalekha Ramesh. All rights reserved.</p>
       </div>
     </motion.footer>
   );

@@ -8,30 +8,27 @@ const projects = [
   {
     title: "E-Commerce Platform",
     description: "Full-stack MERN application with user authentication, shopping cart, payment integration, and admin dashboard.",
-    technologies: ["React", "Node.js", "MongoDB", "Express", "Stripe"],
-    githubUrl: "#",
-    liveUrl: "#"
+    technologies: ["React", "Node.js", "MongoDB", "Express", "Nodemailer"],
+    githubUrl: "#"
   },
   {
-    title: "Task Management App",
-    description: "Collaborative project management tool with real-time updates, drag-and-drop functionality, and team collaboration features.",
-    technologies: ["React", "Socket.io", "Node.js", "PostgreSQL", "Redis"],
-    githubUrl: "#",
-    liveUrl: "#"
+    title: "Google drive clone",
+    description: "Built a Google Drive Clone using MERN stack with file upload, storage,rename,delete permanently,moving to trash and authentication features.",
+    technologies: ["React", "Node.js", "Express", "Cloudinary","MongoDB"],
+    githubUrl: "https://github.com/hemalekha28/google-drive-frontend",
+    liveUrl: "https://google-drive-frontend-rkc3.vercel.app/"
   },
   {
-    title: "Social Media Dashboard",
-    description: "Analytics dashboard for social media management with data visualization and automated reporting features.",
-    technologies: ["React", "Python", "Flask", "Chart.js", "MySQL"],
-    githubUrl: "#",
-    liveUrl: "#"
+    title: "Low-Cost Health Care Locator",
+    description: "Built a Low-Cost Healthcare Locator that helps users find nearby affordable clinics, pharmacies, and health camps with pricing filters and ratings. Integrated geolocation, search, and route directions for quick access to care.",
+    technologies: ["React", "Express", "Node", "OpenStreet-Map", "HTML","CSS","MongoDB"],
+    githubUrl: "https://github.com/hemalekha28/low-cost-health-care-locator",
   },
   {
-    title: "Algorithm Visualizer",
-    description: "Interactive tool for visualizing sorting and pathfinding algorithms with customizable parameters and animations.",
-    technologies: ["Java", "Swing", "Data Structures", "Algorithms"],
-    githubUrl: "#",
-    liveUrl: "#"
+    title: "Speech-to-text Recognition",
+    description: "Implemented a Speech-to-Text recognition app that transcribes audio in real-time and supports multi-language uploads with timestamps and export to text/JSON. Includes playback, edit, and download features for notes and accessibility",
+    technologies: ["React","Node","Express","Webkit","MongoDB"],
+    githubUrl: "https://github.com/hemalekha28/speech-to-text-frontend",
   }
 ];
 

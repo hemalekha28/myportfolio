@@ -5,51 +5,35 @@ import { Calendar, MapPin } from "lucide-react";
 
 const experiences = [
   {
-    role: "Full Stack Developer Intern",
-    company: "Tech Solutions Inc.",
-    duration: "Jun 2024 - Aug 2024",
-    location: "Remote",
+    role: "Web Stack Developer Intern",
+    company: "Labmentix",
+    duration: "July 2025 - Sep 2025",
+    location: "Online",
     description: "Developed responsive web applications using MERN stack, collaborated with senior developers on code reviews, and implemented new features that improved user engagement by 25%.",
     technologies: ["React", "Node.js", "MongoDB", "Express"]
   },
   {
-    role: "Software Development Intern",
-    company: "Digital Innovations Ltd.",
-    duration: "Jan 2024 - May 2024",
-    location: "New York, NY",
-    description: "Built RESTful APIs using Python and Flask, optimized database queries resulting in 40% performance improvement, and participated in agile development process.",
-    technologies: ["Python", "Flask", "PostgreSQL", "Git"]
-  },
-  {
-    role: "Programming Tutor",
-    company: "University Coding Center",
-    duration: "Sep 2023 - Present",
-    location: "Campus",
-    description: "Mentor students in C, Java, and Python programming fundamentals, assist with debugging and problem-solving techniques, and conduct weekly coding workshops.",
-    technologies: ["C", "Java", "Python", "Teaching"]
-  }
+  role: "Generative AI Intern",
+  company: "Systima NX",
+  duration: "Feb 2025 - Apr 2025",
+  location: "Online",
+  description: "Developed and fine-tuned AI models for text generation, integrated generative AI capabilities into web applications, and collaborated in an agile environment to deliver innovative solutions.",
+  technologies: ["Python", "Flask", "Transformers", "PostgreSQL", "Git"]
+}
 ];
 
 const certifications = [
   {
-    name: "AWS Certified Cloud Practitioner",
-    issuer: "Amazon Web Services",
-    date: "2024"
-  },
-  {
     name: "MongoDB Certified Developer",
     issuer: "MongoDB University",
-    date: "2024"
+    date: "2025",
+    link: "https://university.mongodb.com/course_completion/your-certificate-id"
   },
   {
-    name: "Oracle Certified Associate Java SE",
+    name: "Oracle Certified Apex Cloud developer",
     issuer: "Oracle",
-    date: "2023"
-  },
-  {
-    name: "Meta Frontend Developer Certificate",
-    issuer: "Meta (Coursera)",
-    date: "2023"
+    date: "2025",
+    link: "https://catalog-education.oracle.com/pls/certview/sharebadge?id=your-badge-id"
   }
 ];
 

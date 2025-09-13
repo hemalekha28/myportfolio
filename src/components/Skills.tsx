@@ -9,35 +9,38 @@ import {
   GitBranch, 
   Cloud,
   Terminal,
-  Layers
+  Layers,
+  Users
 } from "lucide-react";
 
 const skillCategories = [
   {
     category: "Frontend",
     icon: <Globe className="h-6 w-6" />,
-    skills: ["React", "JavaScript", "TypeScript", "HTML5", "CSS3", "Tailwind CSS", "Framer Motion"]
+    skills: ["React", "JavaScript", "HTML5", "CSS3", "Tailwind CSS"]
   },
   {
     category: "Backend",
     icon: <Code className="h-6 w-6" />,
-    skills: ["Node.js", "Express", "Python", "Java", "C", "REST APIs", "GraphQL"]
-  },
-  {
-    category: "Database",
-    icon: <Database className="h-6 w-6" />,
-    skills: ["MongoDB", "PostgreSQL", "MySQL", "Redis", "SQL", "Database Design"]
+    skills: ["Node.js", "Express", "REST APIs","MongoDB", "SQL"]
   },
   {
     category: "Tools & Technologies",
     icon: <Terminal className="h-6 w-6" />,
-    skills: ["Git", "Docker", "AWS", "Linux", "VS Code", "Postman", "npm/yarn"]
+    skills: ["Git", "VS Code", "Postman","figma"]
   },
+
   {
     category: "Core Concepts",
     icon: <Layers className="h-6 w-6" />,
-    skills: ["Data Structures", "Algorithms", "OOP", "System Design", "Problem Solving", "Debugging"]
-  }
+    skills: ["Data Structures", "Algorithms", "OOPS", "Problem Solving"]
+  },
+  {
+  category: "Soft Skills",
+  icon: <Users className="h-6 w-6" />,
+  skills: ["Communication","Leadership","Teamwork","Adaptability","Time Management"]
+}
+
 ];
 
 export function Skills() {

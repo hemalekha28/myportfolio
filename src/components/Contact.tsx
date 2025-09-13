@@ -1,39 +1,38 @@
 import { motion } from "framer-motion";
 import { Card, CardContent } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
-import { Github, Mail, Download, ExternalLink, Linkedin, Twitter } from "lucide-react";
+import { Mail, Download, ExternalLink, Linkedin, Twitter, Code } from "lucide-react";
 
 const contactLinks = [
   {
-    icon: <Github className="h-6 w-6" />,
+    icon: <Code className="h-6 w-6" />,
     label: "GitHub",
-    url: "https://github.com/your-username",
+    url: "https://github.com/hemalekha28",
     description: "View my code repositories"
   },
   {
     icon: <ExternalLink className="h-6 w-6" />,
-    label: "GeeksforGeeks",
-    url: "https://auth.geeksforgeeks.org/user/your-username",
+    label: "LeetCode",
+    url: "https://leetcode.com/u/HEMA_LEKHA/",
     description: "Check my coding profile"
   },
   {
     icon: <Linkedin className="h-6 w-6" />,
     label: "LinkedIn",
-    url: "https://linkedin.com/in/your-profile",
+    url: "https://www.linkedin.com/in/hema-lekha-97b1a6291/",
     description: "Professional network"
   },
   {
     icon: <Mail className="h-6 w-6" />,
     label: "Email",
-    url: "mailto:your.email@example.com",
+    url: "mailto:hemalekharamesh28@gmail.com",
     description: "Send me a message"
   }
 ];
 
 export function Contact() {
   const downloadResume = () => {
-    // Replace with actual resume link
-    window.open('#', '_blank');
+    window.open('HemalekhaResume.pdf', '_blank');
   };
 
   return (
